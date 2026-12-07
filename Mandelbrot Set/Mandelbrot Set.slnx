@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Mandelbrot Set/Mandelbrot Set.vcxproj" />
+  <Project Path="Mandelbrot Set/Mandelbrot Set.vcxproj" Id="123f7025-0d7e-4e9c-8df7-ff453ea03971" />
 </Solution>
