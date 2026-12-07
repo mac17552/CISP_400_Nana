@@ -1,4 +1,4 @@
-#include "ComplexPlane.h"
+#include "Complexplane.h"
 
 ComplexPlane::ComplexPlane(int pixelWidth, int pixelHeight)
 {
